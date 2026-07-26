@@ -1,0 +1,22 @@
+# Autodesk Inventor temporary and lock files
+*.lck
+*.lock
+*.newver.*
+*.tmp
+~$*
+
+# Inventor automatic backups
+inventor/OldVersions/
+*.old
+*.bak
+
+# Pack and Go logs
+inventor/packngo.log
+
+# Operating system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Export scratch files
+exports/tmp/
